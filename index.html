@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="S.V. Anbu Selvan is a final-year CSE student, full-stack web developer, Flutter developer, and UI/UX designer crafting modern digital experiences."
+    />
+    <meta name="theme-color" content="#050505" />
+    <meta property="og:title" content="S. Anbu Selvan | Portfolio" />
+    <meta property="og:description" content="Premium portfolio website for a full-stack developer and designer." />
+    <meta property="og:type" content="website" />
+    <title>S. Anbu Selvan | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-content">
+        <div class="loading-logo">AS</div>
+        <p>Building a premium experience...</p>
+      </div>
+    </div>
+
+    <div id="particles-js"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">AS</span>
+        <span class="brand-text">Anbu Selvan</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-small magnetic">Let’s Talk</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section" id="hero">
+        <div class="hero-copy" data-aos="fade-right">
+          <p class="eyebrow">Final Year CSE Student • Full Stack Developer • Flutter Developer</p>
+          <h1>
+            I build <span class="gradient-text" id="typed-text"></span>
+          </h1>
+          <p class="hero-description">
+            I’m S.V. Anbu Selvan, a passionate developer crafting premium web experiences,
+            mobile apps, and elegant digital products with a sharp focus on performance and design.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn magnetic">Explore Projects</a>
+            <a href="#resume" class="btn btn-secondary magnetic">Download Resume</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>7th</strong>
+              <span>Semester</span>
+            </div>
+            <div>
+              <strong>10+</strong>
+              <span>Projects</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Dedication</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-aos="fade-left">
+          <div class="orbital-card tilt-card">
+            <div class="card-glow"></div>
+            <div class="profile-card">
+              <img
+                class="profile-portrait"
+                src="ChatGPT%20Image%20Jul%2020,%202026,%2004_42_10%20AM.png"
+                alt="S. Anbu Selvan"
+              />
+              <div class="profile-badge">Available for Opportunities</div>
+              <h3>S. Anbu Selvan</h3>
+              <p>Building intuitive products that feel as premium as they perform.</p>
+              <div class="profile-tags">
+                <span>Flutter</span>
+                <span>Firebase</span>
+                <span>Node.js</span>
+                <span>UI/UX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">About Me</p>
+          <h2>Designing thoughtful software with modern engineering.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass-panel about-card" data-aos="fade-right">
+            <p>
+              I’m a Computer Science Engineering student who loves solving real-world problems through
+              technology. My work blends product thinking, beautiful interfaces, and reliable systems.
+            </p>
+            <p>
+              I believe in clean UI, smooth experiences, and high-quality software that creates lasting impact.
+            </p>
+          </div>
+          <div class="glass-panel about-card" data-aos="fade-left">
+            <h3>Career Objective</h3>
+            <p>
+              To work in a challenging software development environment where I can enhance my technical
+              knowledge, contribute innovative ideas, and build impactful applications.
+            </p>
+            <div class="info-list">
+              <div><span>College</span><strong>Saraswathy College of Engineering and Technology</strong></div>
+              <div><span>Location</span><strong>Dharmapuri, Tamil Nadu, India</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Skills</p>
+          <h2>Core capabilities across product, front-end, and mobile.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="glass-panel skill-card" data-aos="zoom-in">
+            <h3>Frontend</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive Web Design</li>
+            </ul>
+          </div>
+          <div class="glass-panel skill-card" data-aos="zoom-in" data-aos-delay="100">
+            <h3>Mobile & Backend</h3>
+            <ul>
+              <li>Flutter</li>
+              <li>Firebase</li>
+              <li>Node.js</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="glass-panel skill-card" data-aos="zoom-in" data-aos-delay="200">
+            <h3>Design & Workflow</h3>
+            <ul>
+              <li>UI/UX Design</li>
+              <li>Figma</li>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="skill-bars" data-aos="fade-up">
+          <div class="skill-bar-item">
+            <div class="skill-label"><span>Web Development</span><strong>95%</strong></div>
+            <div class="skill-bar"><div class="skill-bar-fill" data-progress="95"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-label"><span>Flutter Development</span><strong>92%</strong></div>
+            <div class="skill-bar"><div class="skill-bar-fill" data-progress="92"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-label"><span>UI/UX Design</span><strong>90%</strong></div>
+            <div class="skill-bar"><div class="skill-bar-fill" data-progress="90"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-label"><span>Firebase & Backend</span><strong>88%</strong></div>
+            <div class="skill-bar"><div class="skill-bar-fill" data-progress="88"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section tech-stack">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Tech Stack</p>
+          <h2>Trending tools and frameworks I work with.</h2>
+        </div>
+        <div class="tech-grid" data-aos="fade-up">
+          <div class="tech-pill"><i class="fa-brands fa-html5"></i> HTML5</div>
+          <div class="tech-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+          <div class="tech-pill"><i class="fa-brands fa-js"></i> JavaScript</div>
+          <div class="tech-pill"><i class="fa-brands fa-python"></i> Python</div>
+          <div class="tech-pill"><i class="fa-solid fa-code"></i> C</div>
+          <div class="tech-pill"><i class="fa-solid fa-mobile-screen-button"></i> Flutter</div>
+          <div class="tech-pill"><i class="fa-solid fa-fire"></i> Firebase</div>
+          <div class="tech-pill"><i class="fa-brands fa-node-js"></i> Node.js</div>
+          <div class="tech-pill"><i class="fa-brands fa-github"></i> GitHub</div>
+          <div class="tech-pill"><i class="fa-brands fa-figma"></i> Figma</div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Services</p>
+          <h2>Premium digital services crafted for growth.</h2>
+        </div>
+        <div class="services-grid">
+          <div class="glass-panel service-card" data-aos="fade-up">
+            <i class="fa-solid fa-globe"></i>
+            <h3>Website Development</h3>
+            <p>High-performing websites that feel cinematic and convert beautifully.</p>
+          </div>
+          <div class="glass-panel service-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Flutter App Development</h3>
+            <p>Modern mobile experiences with smooth interaction and scalable architecture.</p>
+          </div>
+          <div class="glass-panel service-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Responsive UI/UX Design</h3>
+            <p>Polished, intuitive interfaces that feel effortless on every screen.</p>
+          </div>
+          <div class="glass-panel service-card" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Firebase Integration</h3>
+            <p>Secure, scalable backend functionality for real-time and modern apps.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work that blends product ambition with execution.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="glass-panel project-card tilt-card" data-aos="fade-up">
+            <div class="project-top">
+              <h3>Honey Chat</h3>
+              <span>Flutter • Firebase</span>
+            </div>
+            <p>A modern messaging app inspired by WhatsApp and Instagram with real-time chat, image sharing, and social features.</p>
+            <ul>
+              <li>Email Login</li>
+              <li>Realtime Chat</li>
+              <li>Status & Calls</li>
+            </ul>
+          </article>
+          <article class="glass-panel project-card tilt-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-top">
+              <h3>ANBU TECH WORLD</h3>
+              <span>HTML • CSS • JS • Node.js</span>
+            </div>
+            <p>A government e-Sevai center management portal with registration, billing, reports, and certificate services.</p>
+            <ul>
+              <li>Customer Registration</li>
+              <li>OTP Login</li>
+              <li>Admin Dashboard</li>
+            </ul>
+          </article>
+          <article class="glass-panel project-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-top">
+              <h3>Personal Portfolio</h3>
+              <span>HTML • CSS • JS</span>
+            </div>
+            <p>An animated, high-end portfolio website engineered to impress recruiters and modern tech companies.</p>
+            <ul>
+              <li>Glassmorphism UI</li>
+              <li>Motion Design</li>
+              <li>Performance Focused</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Experience</p>
+          <h2>A focused journey through development, design, and product thinking.</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-dot"></div>
+            <div class="glass-panel timeline-card">
+              <h3>Web Development</h3>
+              <p>Building modern websites using semantic HTML, CSS, and JavaScript with performance in mind.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="timeline-dot"></div>
+            <div class="glass-panel timeline-card">
+              <h3>Flutter Development</h3>
+              <p>Creating mobile apps with clean architecture, responsive UIs, and seamless Firebase integration.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-right">
+            <div class="timeline-dot"></div>
+            <div class="glass-panel timeline-card">
+              <h3>UI/UX Design</h3>
+              <p>Designing premium interfaces that balance beauty, functionality, and clarity.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-left">
+            <div class="timeline-dot"></div>
+            <div class="glass-panel timeline-card">
+              <h3>Firebase Integration</h3>
+              <p>Implementing authentication, real-time data, and scalable app backends with Firebase.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section achievements">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Achievements</p>
+          <h2>Momentum built through curiosity and execution.</h2>
+        </div>
+        <div class="counter-grid">
+          <div class="glass-panel counter-card" data-aos="zoom-in">
+            <h3 class="counter-value" data-target="15">0</h3>
+            <p>Projects Built</p>
+          </div>
+          <div class="glass-panel counter-card" data-aos="zoom-in" data-aos-delay="100">
+            <h3 class="counter-value" data-target="100">0</h3>
+            <p>Design Iterations</p>
+          </div>
+          <div class="glass-panel counter-card" data-aos="zoom-in" data-aos-delay="200">
+            <h3 class="counter-value" data-target="7">0</h3>
+            <p>Technologies Mastered</p>
+          </div>
+          <div class="glass-panel counter-card" data-aos="zoom-in" data-aos-delay="300">
+            <h3 class="counter-value" data-target="24">0</h3>
+            <p>Hours of Learning Weekly</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section education" id="resume">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Education</p>
+          <h2>Learning deeply while building boldly.</h2>
+        </div>
+        <div class="education-card glass-panel" data-aos="fade-up">
+          <h3>B.E. Computer Science and Engineering</h3>
+          <p>Saraswathy College of Engineering and Technology</p>
+          <p>7th Semester • Dharmapuri, Tamil Nadu</p>
+          <a href="#contact" class="btn magnetic">Request Resume</a>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading" data-aos="fade-up">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s create something exceptional together.</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="glass-panel contact-card" data-aos="fade-right">
+            <h3>Get in touch</h3>
+            <p>Whether it’s a startup idea, an app concept, or a company opportunity, I’d love to connect.</p>
+            <ul>
+              <li><i class="fa-solid fa-envelope"></i> anbuvelu546@email.com</li>
+              <li><i class="fa-solid fa-phone"></i> +91 6374591110</li>
+              <li><i class="fa-solid fa-location-dot"></i> Dharmapuri, Tamil Nadu</li>
+            </ul>
+          </div>
+          <div class="glass-panel contact-card" data-aos="fade-left">
+            <div class="social-links">
+              <a href="#" class="social-link magnetic"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="social-link magnetic"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#" class="social-link magnetic"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:example@email.com" class="btn magnetic">Start a Conversation</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> S. Anbu Selvan. Crafted with passion and precision.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.1.0/particles.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
